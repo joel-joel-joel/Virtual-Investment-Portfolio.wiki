@@ -23,3 +23,5 @@ I'll be updating which phase I'm up to periodically for my own tracking.
 
 > 15 Nov 2025 ---> Added two new entities (Holding and PortfolioSnapshot), implemented service layers for all entities
 
+> 16 Nov 2025 ---> Implemented portfolio and summary related service layers
+
