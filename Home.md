@@ -25,3 +25,5 @@ I'll be updating which phase I'm up to periodically for my own tracking.
 
 > 16 Nov 2025 ---> Implemented portfolio and summary related service layers
 
+> 17 Nov 2025 ---> Added new entity DividendPayment to resolve conflicting data models. Fixed up errors and logic issues across all layers and entities
+
