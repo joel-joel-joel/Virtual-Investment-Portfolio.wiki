@@ -19,7 +19,7 @@ I'll be updating which phase I'm up to periodically for my own tracking.
 
 > 12 Nov 2025 ---> Repository layer completed
 
-> 14 Nov 2025 ---> DTO's and mapping completed || User, Account and Transaction service layers implemented
+> 14 Nov 2025 ---> DTO's and mapping completed. User, Account and Transaction service layers implemented
 
 > 15 Nov 2025 ---> Added two new entities (Holding and PortfolioSnapshot), implemented service layers for all entities
 
