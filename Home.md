@@ -29,3 +29,5 @@ I'll be updating which phase I'm up to periodically for my own tracking.
 
 > 18 Nov 2025 ---> Finished implementation for security (jwt tokens and authentication), custom/global error handling and controllers
 
+> 19 Nov 2025 ---> Implemented testing for service layer. Successfully ensured 100% test pass rate across business logic related methods across services.
+
