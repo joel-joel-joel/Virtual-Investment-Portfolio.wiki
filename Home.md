@@ -31,3 +31,5 @@ I'll be updating which phase I'm up to periodically for my own tracking.
 
 > 19 Nov 2025 ---> Implemented testing for service layer. Successfully ensured 100% test pass rate across business logic related methods across services.
 
+> 20 Nov 2025 ---> Implemented testing for control, mapping, websocket and most of integration layer. 100% pass rate.
+
