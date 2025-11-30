@@ -37,3 +37,11 @@ I'll be updating which phase I'm up to periodically for my own tracking.
 
 *Phase 1 Completed*
 
+**Phase 2:**
+
+> 27 Nov 2025 ---> Created frontend folder, finished installing dependencies and working out git bugs
+
+> 28 Nov 2025 ---> Started homepage design and layout, implemented color schemes
+
+> 29 Nov 2025 ---> Creted more homepage components and cleaned up ui design
+
