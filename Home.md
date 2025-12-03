@@ -43,5 +43,7 @@ I'll be updating which phase I'm up to periodically for my own tracking.
 
 > 28 Nov 2025 ---> Started homepage design and layout, implemented color schemes
 
-> 29 Nov 2025 ---> Creted more homepage components and cleaned up ui design
+> 29 Nov 2025 ---> Created more homepage components and cleaned up ui design
+
+> 02 Dec 2025 ---> Finished homepage, created and finished portfolio and search page. Added color coding by sector
 
