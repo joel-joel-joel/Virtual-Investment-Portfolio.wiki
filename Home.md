@@ -47,3 +47,7 @@ I'll be updating which phase I'm up to periodically for my own tracking.
 
 > 02 Dec 2025 ---> Finished homepage, created and finished portfolio and search page. Added color coding by sector
 
+> 04 Dec 2025 ---> Finished settings page
+
+> 06 Dec 2025 ---> Finished stock ticker skeleton page
+
