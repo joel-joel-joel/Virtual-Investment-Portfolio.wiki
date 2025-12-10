@@ -51,3 +51,13 @@ I'll be updating which phase I'm up to periodically for my own tracking.
 
 > 06 Dec 2025 ---> Finished stock ticker skeleton page
 
+> 07 Dec 2025 ---> Finished up profile, settings and watchlist page
+
+> 08 Dec 2025 ---> Fixed frontend related bugs and started to map backend and frontend REST API points
+
+> 09 Dec 2025 ---> Implemented API connections for some of the frontend features and connected database for login screen and authentication
+
+> 10 Dec 2025 ---> Added external API (Finnhub and MarketAux) for stock information and market news and attempted to map to frontend stock page
+
+
+
