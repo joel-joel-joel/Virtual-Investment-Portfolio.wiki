@@ -51,7 +51,7 @@ I'll be updating which phase I'm up to periodically for my own tracking.
 
 > 06 Dec 2025 ---> Finished stock ticker skeleton page
 
-> 07 Dec 2025 ---> Finished up profile, settings and watchlist page
+> 07 Dec 2025 ---> Finished up profil and watchlist page
 
 > 08 Dec 2025 ---> Fixed frontend related bugs and started to map backend and frontend REST API points
 
