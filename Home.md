@@ -59,5 +59,6 @@ I'll be updating which phase I'm up to periodically for my own tracking.
 
 > 10 Dec 2025 ---> Added external API (Finnhub and MarketAux) for stock information and market news and attempted to map to frontend stock page
 
+> 11 Dec 2025 ---> Debugged API connecton issues with wallet, buy/sell functionalities and allocation pie chart
 
 
