@@ -61,4 +61,5 @@ I'll be updating which phase I'm up to periodically for my own tracking.
 
 > 11 Dec 2025 ---> Debugged API connecton issues with wallet, buy/sell functionalities and allocation pie chart
 
+> 12 Dec 2025 ---> Installed persistent logic for stock's screen transaction history, account summaries and watchlist adding/removing
 
