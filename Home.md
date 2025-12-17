@@ -63,3 +63,4 @@ I'll be updating which phase I'm up to periodically for my own tracking.
 
 > 12 Dec 2025 ---> Installed persistent logic for stock's screen transaction history, account summaries and watchlist adding/removing
 
+> 16 Dec 2025 ---> Fixed buy/sell logic, implemented dynamic color coding system and normalized search queries
