@@ -65,7 +65,7 @@ I'll be updating which phase I'm up to periodically for my own tracking.
 
 > 16 Dec 2025 ---> Fixed buy/sell logic, implemented dynamic color coding system and normalized search queries
 
-> 17 Dec 2025 ---. Installed limit order logic and tracking 
+> 17 Dec 2025 ---> Installed limit order logic and tracking 
 
 > 18 Dec 2025 ---> Implemented holdings information to earning calendar, top movers and top % holdings. Switched MarketAux api to Yahoo finance for news
 
