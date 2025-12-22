@@ -72,3 +72,5 @@ I'll be updating which phase I'm up to periodically for my own tracking.
 > 19 Dec 2025 ---> Switched from Finnhub to Yahoo finance for stock candles. Implemented diversfication logic for suggested for you page
 
 > 20 Dec 2025 ---> Switched from expo routing to react navigation. Fixed user registration issue with account security breach.
+
+> 21 Dec 2025 ---> Implemented dark mode and fixed account/user security breach
