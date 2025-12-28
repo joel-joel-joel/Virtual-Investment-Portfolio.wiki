@@ -84,4 +84,4 @@ I'll be updating which phase I'm up to periodically for my own tracking.
 
 > 23 Dec 2025 ---> Deployed database to Supabase for easy monitoring and editing
 
-> 29 Dec 2025 ---> Deployed backend to Fly.io and implemented EAS build
+> 28 Dec 2025 ---> Deployed backend to Fly.io and implemented EAS build
