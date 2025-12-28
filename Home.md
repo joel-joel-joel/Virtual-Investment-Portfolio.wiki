@@ -74,3 +74,14 @@ I'll be updating which phase I'm up to periodically for my own tracking.
 > 20 Dec 2025 ---> Switched from expo routing to react navigation. Fixed user registration issue with account security breach.
 
 > 21 Dec 2025 ---> Implemented dark mode and fixed account/user security breach
+
+*Phase 2 Completed*
+
+
+**Phase 3:**
+
+> 22 Dec 2025 ---> Moved to production build, fixed related bugs in migration
+
+> 23 Dec 2025 ---> Deployed database to Supabase for easy monitoring and editing
+
+> 29 Dec 2025 ---> Deployed backend to Fly.io and implemented EAS build
